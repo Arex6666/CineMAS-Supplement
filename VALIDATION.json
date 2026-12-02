@@ -38,9 +38,11 @@
   "participant_quotations_included": false,
   "theme_counts_included": false,
   "zip_files_in_directory": 0,
-  "upload_performed": false,
+  "upload_performed": true,
   "reviewer_access_verified": false,
   "consent_document_included": false,
   "consent_signature_section_included": false,
-  "signed_consent_held_separately": true
+  "signed_consent_held_separately": true,
+  "repository_public_access_verified": true,
+  "journal_submission_upload_performed": false
 }

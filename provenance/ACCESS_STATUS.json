@@ -4,9 +4,12 @@
   "repository_visibility": "public",
   "version_tag": "review-5-public",
   "local_files_checked": true,
-  "upload_performed": false,
-  "repository_public_access_verified": false,
+  "upload_performed": true,
+  "repository_public_access_verified": true,
   "journal_submission_upload_performed": false,
   "reviewer_access_verified": false,
-  "status": "Prepared repository distribution; upload verification pending"
+  "status": "Public repository uploaded; anonymous web and file access verified. Journal-submission access has not been tested.",
+  "verification_method": "Unauthenticated HTTPS requests plus comparison of every repository file with its Git blob hash",
+  "files_verified": 102,
+  "signed_consent_included": false
 }

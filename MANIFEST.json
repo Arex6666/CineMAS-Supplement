@@ -2,8 +2,8 @@
   "version": "review-5-public",
   "code_version": "code-2",
   "historical_version": "reference",
-  "status": "prepared_github_distribution",
-  "upload_performed": false,
+  "status": "published_public_github_distribution",
+  "upload_performed": true,
   "reviewer_access_verified": false,
   "manifest_excludes": [
     "MANIFEST.json",
@@ -480,8 +480,8 @@
     },
     {
       "file": "provenance/ACCESS_STATUS.json",
-      "bytes": 466,
-      "sha256": "60147a9cece66611f4be541332ce6088f16760ffae15814d75c44f51017a0e10",
+      "bytes": 704,
+      "sha256": "c0fdf02e9b5de035e859f47d616cc93ecf47bcf59b9ad8de3c8dade6fd48671f",
       "category": "current_code_or_documentation"
     },
     {
@@ -558,8 +558,8 @@
     },
     {
       "file": "README.md",
-      "bytes": 6018,
-      "sha256": "603d8432271559c467511cda245bfb037f68d7778bcc2714fc38343f1ec75fec",
+      "bytes": 6149,
+      "sha256": "a3168ee64c5e829f832b14d727ac5730a230b92bffb8069a2aedb7bff0a56cec",
       "category": "current_code_or_documentation"
     },
     {
@@ -600,8 +600,8 @@
     },
     {
       "file": "VALIDATION.json",
-      "bytes": 1672,
-      "sha256": "624172f2ea162e63ce3a479fc61724d33ab5e5b07c9c21aa64d23b9940d863c8",
+      "bytes": 1766,
+      "sha256": "f343dd09232ee264880dbffbfb767a03e348bc3fa29f0f4b050b362315cd5333",
       "category": "current_code_or_documentation"
     },
     {
@@ -612,5 +612,7 @@
     }
   ],
   "repository_url": "https://github.com/Arex6666/CineMAS-Supplement",
-  "repository_visibility": "public"
+  "repository_visibility": "public",
+  "repository_public_access_verified": true,
+  "journal_submission_upload_performed": false
 }

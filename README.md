@@ -2,7 +2,7 @@
 
 Release: **review-5-public**. PPO/API source: **code-2**. Reference collection: **reference**.
 
-This repository contains the CineMAS supplementary code, English reference instruments, methodological documentation, and aggregate results. Repository: https://github.com/Arex6666/CineMAS-Supplement. The version tag `review-5-public` identifies this distribution.
+This repository contains the CineMAS supplementary code, English reference instruments, methodological documentation, and aggregate results. Repository: https://github.com/Arex6666/CineMAS-Supplement. The fixed [review-5-public version](https://github.com/Arex6666/CineMAS-Supplement/tree/review-5-public) identifies this distribution.
 
 ## Distribution scope
 
@@ -76,4 +76,4 @@ The current directory should be cited as **review-5-public**, and its API code a
 
 ## Reviewer access
 
-Repository availability is recorded in `provenance/ACCESS_STATUS.json`. The source tag identifies a fixed version for citation. Journal submission and access through the peer-review system are separate from repository availability; no journal upload is asserted here.
+The repository and its files are accessible without signing in. Access verification is recorded in `provenance/ACCESS_STATUS.json`. The source tag identifies a fixed version for citation. Journal submission and access through the peer-review system are separate from repository availability; no journal upload is asserted here.
