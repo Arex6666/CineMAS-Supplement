@@ -1,0 +1,9 @@
+.env
+.env.*
+!.example.env
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Keep signed participant forms outside the public repository.
+/instruments/informed_consent_redacted.pdf

@@ -1,0 +1,2 @@
+contrast,estimate,ci_low,ci_high,p,n_cinemas,n_control,residual_df,pre_center
+CineMAS minus control,14.91525505759366,11.688451343799096,18.14205877138822,4.3679029379154813e-10,15,15,27,59.5

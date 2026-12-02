@@ -1,0 +1,211 @@
+{
+  "version": "reference",
+  "scope": "methods, English reference instruments, aggregate results and source code; no individual study records",
+  "files": [
+    {
+      "file": "aggregates/student_agreement.csv",
+      "bytes": 1789,
+      "sha256": "4a2a7c639d3c7995efaa74e7935482d7764281fa89e0102d9ac5950a6fa0bafd"
+    },
+    {
+      "file": "aggregates/student_results.csv",
+      "bytes": 2090,
+      "sha256": "69e3841e29d6e582af3b5d5e78a8a53fd84d23012cb97f4ad3c4d4180ba66c95"
+    },
+    {
+      "file": "aggregates/student_results.json",
+      "bytes": 11152,
+      "sha256": "1202e28e33a2be9611b0b87622e53c8880b71f013f6b928c8f956c0164bdb8a9"
+    },
+    {
+      "file": "aggregates/technical_subset_agreement.csv",
+      "bytes": 275,
+      "sha256": "620f218b0d604b97e23844482d1b02814060e680c1eecd3f07a4fd203cf39d02"
+    },
+    {
+      "file": "analysis/requirements.txt",
+      "bytes": 50,
+      "sha256": "4a0e8f78eed9b4848008bd9c0aa64eb1372340aa30c3433cd0368f79e61d22b3"
+    },
+    {
+      "file": "analysis/rerun_student_analysis.py",
+      "bytes": 2959,
+      "sha256": "027c781d1ba8c32646deb6c21d3eb573cba397bb0f28390f97c3a572ed984d8c"
+    },
+    {
+      "file": "analysis/statistical_core.py",
+      "bytes": 7265,
+      "sha256": "62e4c33c3a7d54115500a00049024fc1b931cd334e5060b6c2826dd6bc6ef73c"
+    },
+    {
+      "file": "CineMAS_Statistical_Supplement.docx",
+      "bytes": 18801,
+      "sha256": "5f4601d93e6de0b15892a994ad7afa14d4cd11a62c6d40340a8ee18266bf64aa"
+    },
+    {
+      "file": "CineMAS_Statistical_Supplement.pdf",
+      "bytes": 317499,
+      "sha256": "19fde33cdd5e567fc892be4dddb592025a973367f4a1260b7d432ddf0bf43f40"
+    },
+    {
+      "file": "codebook/README.md",
+      "bytes": 360,
+      "sha256": "33d8ca173a37ed9c2cd202a42112ef87fc950a24fb8cde175682561dedf33639"
+    },
+    {
+      "file": "codebook/thematic_codebook.csv",
+      "bytes": 991,
+      "sha256": "961cdee3920a29b10db25bffff23e766acb91e388281cb6aeeae264d20814a4d"
+    },
+    {
+      "file": "codebook/variable_codebook.csv",
+      "bytes": 1384,
+      "sha256": "dacf64e009c87dba63cbae0a9ea2b9f9e348bf483acda529496794f5a69475c4"
+    },
+    {
+      "file": "figures/ancova_source.csv",
+      "bytes": 194,
+      "sha256": "0b5966209ec0e8f0b78236c3964b29db46a05a6405b14151bbb5ee5825b6c110"
+    },
+    {
+      "file": "figures/fig6_ancova_adjusted_contrast.pdf",
+      "bytes": 25561,
+      "sha256": "0107b2086ffcf4331b575a70e544269d45fd78284aac91c6a56e2153fc29d192"
+    },
+    {
+      "file": "figures/fig6_ancova_adjusted_contrast.png",
+      "bytes": 77299,
+      "sha256": "7b58e279f37a9fe1f0f9a200974386ff38d1077dfec93c010c3b1deb47d7b384"
+    },
+    {
+      "file": "figures/fig6_ancova_adjusted_contrast.svg",
+      "bytes": 6520,
+      "sha256": "60b8efe30e3eaf5e608ee180994d88bb17946f70fed5ab68e9198932c2ce93fc"
+    },
+    {
+      "file": "figures/fig6_ancova_adjusted_contrast.tiff",
+      "bytes": 8921006,
+      "sha256": "77644a3eff1418e27f7e233119824a0cde1d582082200af8b616046712c19d1f"
+    },
+    {
+      "file": "figures/figure_contract.md",
+      "bytes": 1655,
+      "sha256": "60fd4ab7692c4241b6ff229a901aa00d1f4ac8ce0952199f47bcd59d5aace218"
+    },
+    {
+      "file": "figures/figure_qa.json",
+      "bytes": 382,
+      "sha256": "9c9a39a5c712170bcf89f069e4e9798ccd1dd03a609411b4abcbaf3b13824875"
+    },
+    {
+      "file": "figures/plot_ancova.py",
+      "bytes": 3856,
+      "sha256": "6312dfadaba40773527bf7ed0aa7b5b09cd5097388e369363ac8f66d6ad8d331"
+    },
+    {
+      "file": "figures/requirements.txt",
+      "bytes": 34,
+      "sha256": "1558bbd225f3f424116f2a0784e6ce3ecd19908d680cd7cd58ada673266ffe0b"
+    },
+    {
+      "file": "instruments/K01_scoring_reference.md",
+      "bytes": 4720,
+      "sha256": "c609b579f278f6c6e63df442571f4c752a4afa257ae2f217146b9503797ea342"
+    },
+    {
+      "file": "instruments/K01_SUS_reference_v1_1.docx",
+      "bytes": 41943,
+      "sha256": "4976cc774901a8e2c023b498c06e0fd298e88040bfb817a8f48f117e82ae8106"
+    },
+    {
+      "file": "instruments/K01_SUS_reference_v1_1.pdf",
+      "bytes": 324941,
+      "sha256": "669090481ad224ea011dfb05b7ba9f5431f48615d2a9895db306969885532579"
+    },
+    {
+      "file": "ppo_controller/configs/default.json",
+      "bytes": 6343,
+      "sha256": "e9bb4546ac8e9b21610f526e0dd1828daa9ced6c246fbc5eee82db7a497144cf"
+    },
+    {
+      "file": "ppo_controller/MODEL_CARD.md",
+      "bytes": 4040,
+      "sha256": "7e5ccaec872457b458ffca7fcf19d92f1cf8ec9134abf451f1c1461f1d48fb62"
+    },
+    {
+      "file": "ppo_controller/requirements.txt",
+      "bytes": 60,
+      "sha256": "285d682bc7bdbe1b666770d0e447f00dd7d1b51d85e477526bdfcf2fe9369b01"
+    },
+    {
+      "file": "ppo_controller/scripts/train.py",
+      "bytes": 4619,
+      "sha256": "230c1923db0ef5598ae1bc18e19cfa121d851855a304f993cfcd902208da973e"
+    },
+    {
+      "file": "ppo_controller/src/cinemas_ppo/__init__.py",
+      "bytes": 258,
+      "sha256": "de7cb75bcedad60e9b6b83c129dc5e35d8284e4ce00ed40c101df8b07bb08911"
+    },
+    {
+      "file": "ppo_controller/src/cinemas_ppo/analysis.py",
+      "bytes": 33314,
+      "sha256": "f3185dd516be461ed35916f072d571651c0ea02d8fe6a51185ccacefba088867"
+    },
+    {
+      "file": "ppo_controller/src/cinemas_ppo/config.py",
+      "bytes": 14551,
+      "sha256": "0d6a09e4d9d48a9313df2386952d46f797ad00800b3fa54db3d053b2e04bc5d6"
+    },
+    {
+      "file": "ppo_controller/src/cinemas_ppo/environment.py",
+      "bytes": 12028,
+      "sha256": "f9c11d274c67dea47415666329cfa6e8c568ad26d4febb88f43cd25933d3f5a9"
+    },
+    {
+      "file": "ppo_controller/src/cinemas_ppo/network.py",
+      "bytes": 13468,
+      "sha256": "3157093340642fc2651b070d081ed4527dd5b30fe311b6adeb35b10ada68fca6"
+    },
+    {
+      "file": "ppo_controller/src/cinemas_ppo/ppo.py",
+      "bytes": 11261,
+      "sha256": "90f197c1eb0e19dfd27601f408fcf7bbe5817164eaf143f0ec39b11ce6d5540d"
+    },
+    {
+      "file": "ppo_controller/SYNTHETIC_DATA_NOTICE.md",
+      "bytes": 1195,
+      "sha256": "340f6d267d2e1238cc989ead8f2772e77bd9518f5318b0300523d160cf79ae15"
+    },
+    {
+      "file": "ppo_controller/tests/conftest.py",
+      "bytes": 710,
+      "sha256": "bf9906a6463b4cc252477ea067be297a66a3585a8d18b285e1d1f3ea09eb145b"
+    },
+    {
+      "file": "ppo_controller/tests/test_config_environment.py",
+      "bytes": 8871,
+      "sha256": "4a3d967f1648eef2c0977db4c60deffdb4e238f5663b64f71015755fbe3011d0"
+    },
+    {
+      "file": "ppo_controller/tests/test_network_ppo.py",
+      "bytes": 14390,
+      "sha256": "6a9da36f4eaa64ef2e585054baa8b60b0574730e260347e9496e56ed7d134701"
+    },
+    {
+      "file": "README.md",
+      "bytes": 5229,
+      "sha256": "4843bbefc6853fb5fb75bd488b7c39b0e8da9e3bc47db7198d9488dbe5078054"
+    },
+    {
+      "file": "S1_methods_and_measurement.md",
+      "bytes": 14943,
+      "sha256": "35823a540f51c2add30175f83a7b72fe3c8eedd92dca54a5b10f1b2d7b82b55a"
+    },
+    {
+      "file": "validation.json",
+      "bytes": 679,
+      "sha256": "4aa291d33088a1e93d4b643c4cc911fdec8be8412b9ed33d6aad3e10046689ad"
+    }
+  ]
+}

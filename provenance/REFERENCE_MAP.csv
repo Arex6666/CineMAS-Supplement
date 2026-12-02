@@ -1,0 +1,78 @@
+citation_source,mentioned_material,included_path,path_exists,status,note
+cinemas_tlt(1).tex:432; response.tex:199-204,CineMAS Review Supplement version reference,archive/reference,True,included_unpacked,Reference collection with English instrument translations and a PDF reading copy; original source hashes retained separately.
+response.tex:199-204; archived README,README.md,archive/reference/README.md,True,included,
+response.tex:199-204; archived README,MANIFEST.json,archive/reference/MANIFEST.json,True,included,
+response.tex:199-204; archived README,SHA256SUMS.txt,archive/reference/SHA256SUMS.txt,True,included,
+response.tex:199-204; archived README,validation.json,archive/reference/validation.json,True,included,
+response.tex:199-204; archived README,S1_methods_and_measurement.md,archive/reference/S1_methods_and_measurement.md,True,included,
+response.tex:199-204; archived README,CineMAS_Statistical_Supplement.docx,archive/reference/CineMAS_Statistical_Supplement.docx,True,included,
+response.tex:199-204; archived README,CineMAS_Statistical_Supplement.pdf,archive/reference/CineMAS_Statistical_Supplement.pdf,True,included,
+manuscript/response material description; original archive manifest,aggregates/student_agreement.csv,archive/reference/aggregates/student_agreement.csv,True,included,
+manuscript/response material description; original archive manifest,aggregates/student_results.csv,archive/reference/aggregates/student_results.csv,True,included,
+manuscript/response material description; original archive manifest,aggregates/student_results.json,archive/reference/aggregates/student_results.json,True,included,
+manuscript/response material description; original archive manifest,aggregates/technical_subset_agreement.csv,archive/reference/aggregates/technical_subset_agreement.csv,True,included,
+manuscript/response material description; original archive manifest,analysis/requirements.txt,archive/reference/analysis/requirements.txt,True,included,
+manuscript/response material description; original archive manifest,analysis/rerun_student_analysis.py,archive/reference/analysis/rerun_student_analysis.py,True,included,
+manuscript/response material description; original archive manifest,analysis/statistical_core.py,archive/reference/analysis/statistical_core.py,True,included,
+manuscript/response material description; original archive manifest,codebook/README.md,archive/reference/codebook/README.md,True,included,
+manuscript/response material description; original archive manifest,codebook/thematic_codebook.csv,archive/reference/codebook/thematic_codebook.csv,True,included,
+manuscript/response material description; original archive manifest,codebook/variable_codebook.csv,archive/reference/codebook/variable_codebook.csv,True,included,
+manuscript/response material description; original archive manifest,figures/ancova_source.csv,archive/reference/figures/ancova_source.csv,True,included,
+manuscript/response material description; original archive manifest,figures/fig6_ancova_adjusted_contrast.pdf,archive/reference/figures/fig6_ancova_adjusted_contrast.pdf,True,included,
+manuscript/response material description; original archive manifest,figures/fig6_ancova_adjusted_contrast.png,archive/reference/figures/fig6_ancova_adjusted_contrast.png,True,included,
+manuscript/response material description; original archive manifest,figures/fig6_ancova_adjusted_contrast.svg,archive/reference/figures/fig6_ancova_adjusted_contrast.svg,True,included,
+manuscript/response material description; original archive manifest,figures/fig6_ancova_adjusted_contrast.tiff,archive/reference/figures/fig6_ancova_adjusted_contrast.tiff,True,included,
+manuscript/response material description; original archive manifest,figures/figure_contract.md,archive/reference/figures/figure_contract.md,True,included,
+manuscript/response material description; original archive manifest,figures/figure_qa.json,archive/reference/figures/figure_qa.json,True,included,
+manuscript/response material description; original archive manifest,figures/plot_ancova.py,archive/reference/figures/plot_ancova.py,True,included,
+manuscript/response material description; original archive manifest,figures/requirements.txt,archive/reference/figures/requirements.txt,True,included,
+manuscript/response material description; original archive manifest,instruments/K01_scoring_reference.md,archive/reference/instruments/K01_scoring_reference.md,True,included,
+manuscript/response material description; original archive manifest,instruments/K01_SUS_reference_v1_1.docx,archive/reference/instruments/K01_SUS_reference_v1_1.docx,True,included,
+manuscript/response material description; original archive manifest,ppo_controller/configs/default.json,archive/reference/ppo_controller/configs/default.json,True,included,
+manuscript/response material description; original archive manifest,ppo_controller/MODEL_CARD.md,archive/reference/ppo_controller/MODEL_CARD.md,True,included,
+manuscript/response material description; original archive manifest,ppo_controller/requirements.txt,archive/reference/ppo_controller/requirements.txt,True,included,
+manuscript/response material description; original archive manifest,ppo_controller/scripts/train.py,archive/reference/ppo_controller/scripts/train.py,True,included,
+manuscript/response material description; original archive manifest,ppo_controller/src/cinemas_ppo/__init__.py,archive/reference/ppo_controller/src/cinemas_ppo/__init__.py,True,included,
+manuscript/response material description; original archive manifest,ppo_controller/src/cinemas_ppo/analysis.py,archive/reference/ppo_controller/src/cinemas_ppo/analysis.py,True,included,
+manuscript/response material description; original archive manifest,ppo_controller/src/cinemas_ppo/config.py,archive/reference/ppo_controller/src/cinemas_ppo/config.py,True,included,
+manuscript/response material description; original archive manifest,ppo_controller/src/cinemas_ppo/environment.py,archive/reference/ppo_controller/src/cinemas_ppo/environment.py,True,included,
+manuscript/response material description; original archive manifest,ppo_controller/src/cinemas_ppo/network.py,archive/reference/ppo_controller/src/cinemas_ppo/network.py,True,included,
+manuscript/response material description; original archive manifest,ppo_controller/src/cinemas_ppo/ppo.py,archive/reference/ppo_controller/src/cinemas_ppo/ppo.py,True,included,
+manuscript/response material description; original archive manifest,ppo_controller/SYNTHETIC_DATA_NOTICE.md,archive/reference/ppo_controller/SYNTHETIC_DATA_NOTICE.md,True,included,
+manuscript/response material description; original archive manifest,ppo_controller/tests/conftest.py,archive/reference/ppo_controller/tests/conftest.py,True,included,
+manuscript/response material description; original archive manifest,ppo_controller/tests/test_config_environment.py,archive/reference/ppo_controller/tests/test_config_environment.py,True,included,
+manuscript/response material description; original archive manifest,ppo_controller/tests/test_network_ppo.py,archive/reference/ppo_controller/tests/test_network_ppo.py,True,included,
+R1.1 response draft,network.py,cinemas_ppo/network.py,True,included,Current PPO/API code release: code-2.
+R1.1 response draft,ppo.py,cinemas_ppo/ppo.py,True,included,Current PPO/API code release: code-2.
+R1.1 response draft,interfaces.py,cinemas_ppo/interfaces.py,True,included,Current PPO/API code release: code-2.
+R1.1 response draft,training_parameters.json,training_parameters.json,True,included,Current PPO/API code release: code-2.
+Current API-code request,.example.env,.example.env,True,included,
+Current data-organization request,Individual worksheet exports,data/README.md,True,documentation_only_not_distributed,Input availability and provenance are documented; row-level exports are not distributed.
+Current study-material inventory,Archived v1.0 reference forms,instruments/v1_0,True,included_reference_only,Not proof of actual administration
+Supplementary figure README,Figure_S1_workflow.pdf,figures/Figure_S1_workflow.pdf,True,included,
+R1.3 participant-procedure revision draft,Original informed consent form,instruments/README.md,True,documentation_only_not_distributed,Signed consent document held separately; not included in the public repository.
+Reviewer comment 6 response draft; current supplement README,codebook.csv,qualitative/codebook.csv,True,included,Instrument rationale or qualitative method documentation
+Reviewer comment 6 response draft; current supplement README,coder_profiles.csv,qualitative/coder_profiles.csv,True,included_author_confirmed_profile,"Confirmed disciplines, manuscript authorship and analytic roles; other role fields unspecified"
+Reviewer comment 6 response draft; current supplement README,coding_log.csv,qualitative/coding_log.csv,True,included_template,Record template for completion from actual study records
+Reviewer comment 6 response draft; current supplement README,development_log.csv,qualitative/development_log.csv,True,included_author_confirmed_procedure,Author-confirmed procedural overview; segment-level coding and evidence recorded separately
+Reviewer comment 6 response draft; current supplement README,group_evidence.csv,qualitative/group_evidence.csv,True,included_template,Record template for completion from actual study records
+Reviewer comment 6 response draft; current supplement README,README.md,qualitative/README.md,True,included,Instrument rationale or qualitative method documentation
+Reviewer comment 6 response draft; current supplement README,reflection_coding_manual.docx,qualitative/reflection_coding_manual.docx,True,included,Instrument rationale or qualitative method documentation
+Reviewer comment 6 response draft; current supplement README,reflection_coding_manual.md,qualitative/reflection_coding_manual.md,True,included,Instrument rationale or qualitative method documentation
+Reviewer comment 6 response draft; current supplement README,reflection_coding_manual.pdf,qualitative/reflection_coding_manual.pdf,True,included,Instrument rationale or qualitative method documentation
+Reviewer comment 6 response draft; current supplement README,04_item_and_scoring_rationale.docx,instruments/v1_0/04_item_and_scoring_rationale.docx,True,included,Instrument rationale or qualitative method documentation
+Reviewer comment 6 response draft; current supplement README,04_item_and_scoring_rationale.md,instruments/v1_0/04_item_and_scoring_rationale.md,True,included,Instrument rationale or qualitative method documentation
+Reviewer comment 6 response draft; current supplement README,04_item_and_scoring_rationale.pdf,instruments/v1_0/04_item_and_scoring_rationale.pdf,True,included,Instrument rationale or qualitative method documentation
+Current supplementary documentation,README.md,README.md,True,included,English documentation or reference form
+Current supplementary documentation,PPO_README.md,PPO_README.md,True,included,English documentation or reference form
+Current supplementary documentation,ALGORITHM_AND_INTERFACES.md,ALGORITHM_AND_INTERFACES.md,True,included,English documentation or reference form
+Current supplementary documentation,DATA_DICTIONARY.csv,data/DATA_DICTIONARY.csv,True,included,English documentation or reference form
+Current supplementary documentation,record_origin.json,provenance/record_origin.json,True,included,English documentation or reference form
+Current supplementary documentation,README.md,instruments/README.md,True,included,English documentation or reference form
+Current supplementary documentation,K01_SUS_reference_v1_1.pdf,archive/reference/instruments/K01_SUS_reference_v1_1.pdf,True,included,English documentation or reference form
+Current supplementary documentation,01_student_questionnaire.docx,instruments/v1_0/01_student_questionnaire.docx,True,included,English documentation or reference form
+Current supplementary documentation,01_student_questionnaire.pdf,instruments/v1_0/01_student_questionnaire.pdf,True,included,English documentation or reference form
+Current supplementary documentation,02_expert_rating_rubric.docx,instruments/v1_0/02_expert_rating_rubric.docx,True,included,English documentation or reference form
+Current supplementary documentation,02_expert_rating_rubric.pdf,instruments/v1_0/02_expert_rating_rubric.pdf,True,included,English documentation or reference form
+Current supplementary documentation,03_scoring_and_administration_guide.docx,instruments/v1_0/03_scoring_and_administration_guide.docx,True,included,English documentation or reference form
+Current supplementary documentation,03_scoring_and_administration_guide.pdf,instruments/v1_0/03_scoring_and_administration_guide.pdf,True,included,English documentation or reference form

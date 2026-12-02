@@ -1,0 +1,125 @@
+{
+  "generator_version": "2.1.0",
+  "data_origin": "synthetic_simulation",
+  "seeds": [11, 29, 47, 71, 101],
+  "genres": ["fairy_tale", "science_fiction", "history", "suspense"],
+  "personalities": ["analytical", "imaginative", "conservative", "detail_oriented", "risk_taking"],
+  "quality_dimensions": ["story_structure", "character_development", "thematic_expression", "dialogue_quality", "temporal_consistency", "text_video_alignment"],
+  "score_thresholds": [4.0, 3.8, 3.5, 4.0, 4.2, 4.0],
+  "max_revision_steps": 6,
+  "train_prompt_count": 160,
+  "validation_prompt_count": 40,
+  "test_prompt_count": 40,
+  "action_effects": [
+    {"name": "revise_story_structure", "dimension_gains": [0.42, 0.10, 0.04, 0.20, 0.02, 0.04]},
+    {"name": "revise_character_development", "dimension_gains": [0.10, 0.42, 0.05, 0.08, 0.02, 0.03]},
+    {"name": "revise_thematic_expression", "dimension_gains": [0.05, 0.04, 0.43, 0.06, 0.08, 0.06]},
+    {"name": "revise_dialogue_quality", "dimension_gains": [0.16, 0.06, 0.04, 0.43, 0.05, 0.04]},
+    {"name": "revise_temporal_consistency", "dimension_gains": [0.03, 0.02, 0.07, 0.05, 0.45, 0.05]},
+    {"name": "revise_text_video_alignment", "dimension_gains": [0.04, 0.03, 0.09, 0.04, 0.06, 0.43]}
+  ],
+  "simulator": {
+    "initial_score_mean": 3.05,
+    "initial_score_std": 0.22,
+    "initial_score_min": 1.0,
+    "initial_score_max": 5.0,
+    "transition_noise_std": 0.025,
+    "diminishing_return_rate": 0.30,
+    "score_headroom_floor": 0.10
+  },
+  "genre_parameters": {
+    "fairy_tale": {"score_offset": [0.08, 0.10, 0.16, 0.03, 0.10, -0.04], "gain_multiplier": 1.03},
+    "science_fiction": {"score_offset": [0.04, -0.02, 0.14, 0.06, 0.02, 0.10], "gain_multiplier": 0.99},
+    "history": {"score_offset": [0.16, 0.04, -0.04, 0.06, 0.02, 0.02], "gain_multiplier": 0.96},
+    "suspense": {"score_offset": [0.05, 0.03, 0.02, 0.18, 0.06, -0.02], "gain_multiplier": 1.02}
+  },
+  "difficulty_parameters": {
+    "easy": {"initial_score_offset": 0.25, "gain_multiplier": 1.08, "state_value": 0.0},
+    "moderate": {"initial_score_offset": 0.0, "gain_multiplier": 1.0, "state_value": 0.5},
+    "hard": {"initial_score_offset": -0.25, "gain_multiplier": 0.90, "state_value": 1.0}
+  },
+  "personality_parameters": {
+    "analytical": {"score_offset": [0.08, 0.02, 0.00, 0.05, 0.00, 0.10], "gain_multiplier": 1.00},
+    "imaginative": {"score_offset": [0.03, 0.05, 0.12, 0.00, 0.07, -0.03], "gain_multiplier": 1.02},
+    "conservative": {"score_offset": [0.05, 0.04, -0.02, 0.05, 0.01, 0.07], "gain_multiplier": 0.96},
+    "detail_oriented": {"score_offset": [0.02, 0.07, 0.03, 0.04, 0.05, 0.12], "gain_multiplier": 1.00},
+    "risk_taking": {"score_offset": [0.06, 0.02, 0.09, 0.08, 0.03, -0.01], "gain_multiplier": 1.04}
+  },
+  "reward_parameters": {
+    "dimension_weights": [1.0, 1.0, 1.0, 1.0, 1.0, 1.0],
+    "step_penalty": 0.015,
+    "regression_penalty": 0.10,
+    "unnecessary_revision_penalty": 0.08,
+    "threshold_bonus": 0.20,
+    "terminal_quality_weight": 0.25
+  },
+  "participant_parameters": {
+    "synthetic_participant_count": 30,
+    "age_bands": ["18_24", "25_34", "35_44", "45_plus"],
+    "age_band_probabilities": [0.38, 0.34, 0.18, 0.10],
+    "gender_categories": ["woman", "man", "nonbinary_or_self_describe", "prefer_not_to_say"],
+    "gender_category_probabilities": [0.48, 0.46, 0.03, 0.03],
+    "personality_assignment": "uniform_synthetic",
+    "record_provenance": "synthetic_simulation_only"
+  },
+  "rater_parameters": {
+    "synthetic_rater_count": 3,
+    "three_rater_criteria": ["narrative_coherence", "character_consistency", "visual_quality", "overall_creativity"],
+    "three_rater_ordinal_thresholds": {
+      "narrative_coherence": [-0.92, -0.30, 0.32, 0.94],
+      "character_consistency": [-0.88, -0.27, 0.35, 0.96],
+      "visual_quality": [-0.95, -0.33, 0.29, 0.91],
+      "overall_creativity": [-0.84, -0.24, 0.38, 0.99]
+    },
+    "ten_rater_criteria": ["theme_consistency", "character_development", "plot_coherence", "creativity"],
+    "ten_rater_ordinal_thresholds": {
+      "theme_consistency": [-0.91, -0.29, 0.31, 0.93],
+      "character_development": [-0.87, -0.26, 0.36, 0.97],
+      "plot_coherence": [-0.94, -0.32, 0.30, 0.92],
+      "creativity": [-0.83, -0.23, 0.39, 1.00]
+    },
+    "system_conditions": ["CineMAS", "without_prompt_optimization", "without_PPO_feedback", "OpenAI_o1", "GPT_4o_single_agent"],
+    "system_effects": {"CineMAS": 0.45, "without_prompt_optimization": 0.22, "without_PPO_feedback": 0.12, "OpenAI_o1": -0.05, "GPT_4o_single_agent": -0.35},
+    "score_noise_std": 0.18,
+    "scale_min": 1,
+    "scale_max": 5,
+    "record_provenance": "synthetic_simulation_only"
+  },
+  "video_proxy_parameters": {
+    "metric_mode": "synthetic_proxy",
+    "implementation_status": "not_executed_on_video",
+    "metrics": ["clip_score_proxy", "temporal_consistency_proxy", "fvd_proxy", "niqe_proxy"],
+    "system_conditions": ["CineMAS", "without_PPO_feedback", "Keling_1_6", "Runway_Gen_3_Alpha", "Runway_Gen_3_Alpha_Turbo", "Pika_v4_0_0"],
+    "system_effects": {"CineMAS": 0.10, "without_PPO_feedback": -0.02, "Keling_1_6": -0.12, "Runway_Gen_3_Alpha": 0.02, "Runway_Gen_3_Alpha_Turbo": 0.05, "Pika_v4_0_0": 0.0},
+    "protocol": {
+      "clip_checkpoint": "openai/clip-vit-large-patch14-336",
+      "clip_aggregation": "per_generated_video_then_system_repetition_mean",
+      "frame_sampling": "16_uniform_frames_per_clip",
+      "temporal_method": "mean_adjacent_CLIP_frame_cosine",
+      "niqe_preprocessing": "RGB_to_Y_channel_resize_short_side_256",
+      "niqe_aggregation": "per_frame_then_video_then_system_repetition_mean",
+      "fvd_feature_extractor": "I3D_Kinetics400_logits",
+      "fvd_reference_scope": "same_30_prompt_reference_set",
+      "frozen_preprocessing_specification": "16_uniform_frames;RGB_to_Y_short_side_256;I3D_Kinetics400_logits",
+      "duration_seconds": 5,
+      "resolution": "1280x720",
+      "frame_rate": 24
+    }
+  },
+  "ppo": {
+    "hidden_sizes": [48, 32],
+    "gamma": 0.97,
+    "gae_lambda": 0.95,
+    "clip_ratio": 0.2,
+    "value_clip": 0.2,
+    "entropy_coef": 0.01,
+    "value_coef": 0.5,
+    "learning_rate": 0.0007,
+    "gradient_clip_norm": 0.5,
+    "rollout_steps": 256,
+    "update_epochs": 6,
+    "minibatch_size": 64,
+    "training_episodes": 1200,
+    "evaluation_episodes": 200
+  }
+}

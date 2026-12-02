@@ -1,0 +1,57 @@
+﻿file,field,definition,values_or_unit,missing_values
+expert_artifact_ratings.csv,expert_id,Expert-coded worksheet identifier,E01-E13; does not establish independent collection,empty; none in this export
+expert_artifact_ratings.csv,output_id,Rated output code,SW01-SW30 or SP01-SP12,empty; none in this export
+expert_artifact_ratings.csv,story_id,Source story/task code,preserved source code,empty; none in this export
+expert_artifact_ratings.csv,narrative,"Narrative coherence; mean in summary, category in expert rows",1-5,empty; none in this export
+expert_artifact_ratings.csv,character,Character consistency/development for the corresponding rating task,1-5,empty; none in this export
+expert_artifact_ratings.csv,visual,"Visual quality; mean in summary, category in expert rows",1-5,empty; none in this export
+expert_artifact_ratings.csv,creativity,"Creativity; mean in summary, category in expert rows",1-5,empty; none in this export
+expert_artifact_ratings.csv,source_id,Workbook identifier joined to provenance/source_files.csv,source_Sxx or source_Exx,empty; none in this export
+expert_artifact_ratings.csv,source_row,One-based row in the originating worksheet,positive integer,empty; none in this export
+expert_artifact_ratings.csv,record_origin,Provenance of the provided records,script_authored,empty; none in this export
+expert_technical_ratings.csv,expert_id,Expert-coded worksheet identifier,E01-E13; does not establish independent collection,empty; none in this export
+expert_technical_ratings.csv,output_id,Rated output code,SW01-SW30 or SP01-SP12,empty; none in this export
+expert_technical_ratings.csv,story_id,Source story/task code,preserved source code,empty; none in this export
+expert_technical_ratings.csv,theme,Technical-output theme consistency category,integer 1-5,empty; none in this export
+expert_technical_ratings.csv,character,Character consistency/development for the corresponding rating task,1-5,empty; none in this export
+expert_technical_ratings.csv,plot,Technical-output plot coherence category,integer 1-5,empty; none in this export
+expert_technical_ratings.csv,creativity,"Creativity; mean in summary, category in expert rows",1-5,empty; none in this export
+expert_technical_ratings.csv,source_id,Workbook identifier joined to provenance/source_files.csv,source_Sxx or source_Exx,empty; none in this export
+expert_technical_ratings.csv,source_row,One-based row in the originating worksheet,positive integer,empty; none in this export
+expert_technical_ratings.csv,record_origin,Provenance of the provided records,script_authored,empty; none in this export
+knowledge_responses.csv,student_id,Numbered worksheet identifier,S01-S30,empty; none in this export
+knowledge_responses.csv,group,Group code recorded in the local worksheet,A1/B1; not authentication of allocation,empty; none in this export
+knowledge_responses.csv,timepoint,Recorded knowledge-test occasion,pre/post,empty; none in this export
+knowledge_responses.csv,item_id,Question identifier,Q1-Q12 or SUS1-SUS10,empty; none in this export
+knowledge_responses.csv,answer,Existing multiple-choice selection or short-answer text,UTF-8 text; no rewriting,empty; none in this export
+knowledge_responses.csv,score,Existing knowledge-item score,0-2 for Q1-Q8; 0-6 for Q9-Q12,empty; none in this export
+knowledge_responses.csv,maximum,Maximum points for the item,2 or 6,empty; none in this export
+knowledge_responses.csv,instrument_version,Instrument label in the source worksheet,Preserved label; administration not authenticated,empty; none in this export
+knowledge_responses.csv,source_id,Workbook identifier joined to provenance/source_files.csv,source_Sxx or source_Exx,empty; none in this export
+knowledge_responses.csv,source_row,One-based row in the originating worksheet,positive integer,empty; none in this export
+knowledge_responses.csv,record_origin,Provenance of the provided records,script_authored,empty; none in this export
+student_summary.csv,student_id,Numbered worksheet identifier,S01-S30,empty; none in this export
+student_summary.csv,group,Group code recorded in the local worksheet,A1/B1; not authentication of allocation,empty; none in this export
+student_summary.csv,artifact_id,Student-output code,SW01-SW30,empty; none in this export
+student_summary.csv,pre,Pre-test item sum multiplied by 2.5,0-100,empty; none in this export
+student_summary.csv,post,Post-test item sum multiplied by 2.5,0-100,empty; none in this export
+student_summary.csv,gain,Paired post minus pre,-100 to 100,empty; none in this export
+student_summary.csv,sus,SUS keyed contribution sum multiplied by 2.5,0-100,empty; none in this export
+student_summary.csv,narrative,"Narrative coherence; mean in summary, category in expert rows",1-5,empty; none in this export
+student_summary.csv,character,Character consistency/development for the corresponding rating task,1-5,empty; none in this export
+student_summary.csv,visual,"Visual quality; mean in summary, category in expert rows",1-5,empty; none in this export
+student_summary.csv,creativity,"Creativity; mean in summary, category in expert rows",1-5,empty; none in this export
+student_summary.csv,source_id,Workbook identifier joined to provenance/source_files.csv,source_Sxx or source_Exx,empty; none in this export
+student_summary.csv,record_origin,Provenance of the provided records,script_authored,empty; none in this export
+sus_responses.csv,student_id,Numbered worksheet identifier,S01-S30,empty; none in this export
+sus_responses.csv,group,Group code recorded in the local worksheet,A1/B1; not authentication of allocation,empty; none in this export
+sus_responses.csv,item_id,Question identifier,Q1-Q12 or SUS1-SUS10,empty; none in this export
+sus_responses.csv,response,Raw SUS response category,integer 1-5,empty; none in this export
+sus_responses.csv,keyed_contribution,SUS contribution after polarity handling,integer 0-4,empty; none in this export
+sus_responses.csv,source_id,Workbook identifier joined to provenance/source_files.csv,source_Sxx or source_Exx,empty; none in this export
+sus_responses.csv,source_row,One-based row in the originating worksheet,positive integer,empty; none in this export
+sus_responses.csv,record_origin,Provenance of the provided records,script_authored,empty; none in this export
+technical_output_index.csv,output_id,Rated output code,SW01-SW30 or SP01-SP12,empty; none in this export
+technical_output_index.csv,story_id,Source story/task code,preserved source code,empty; none in this export
+technical_output_index.csv,system_code,Blinded system label in local output index,SYS-A to SYS-D; named-system mapping not inferred,empty; none in this export
+technical_output_index.csv,record_origin,Provenance of the provided records,script_authored,empty; none in this export

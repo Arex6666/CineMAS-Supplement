@@ -1,0 +1,5 @@
+code,definition,include,exclude
+workflow_visibility,Understanding production stages and their relations,A reflection connects visible workflow stages or intermediate outputs to procedural understanding,A bare claim of faster generation without a workflow-understanding account
+targeted_feedback,Feedback used to identify and revise a specific problem,A reflection connects an evaluation or suggestion to a particular revision decision,Generic praise of AI quality without a feedback or revision process
+narrative_visual_connections,Connections between narrative choices and visual realization,"A reflection links character, plot, shot, or visual decisions",A standalone aesthetic preference with no narrative connection
+fine_grained_video_control,Difficulty or uncertainty controlling video details,"A reflection describes unwanted detail variation, fine control difficulties, retries, or workarounds",General dislike without a description of the relevant generation-control difficulty

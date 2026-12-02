@@ -1,0 +1,7 @@
+﻿sequence_id,step,status,coder_ids,initial_code_source,manual_stage,previous_definition,revised_definition,decision_reason,source_locator,affected_segments,manual_version
+1,Read the reflections,author_confirmed_procedural_summary,A;B,,Familiarization,,,,Author-confirmed procedural account,,v1.1
+2,Generate initial codes,author_confirmed_procedural_summary,A;B,Reflections,Initial coding,,,,Author-confirmed procedural account,,v1.1
+3,Specify code definitions and inclusion/exclusion criteria,author_confirmed_procedural_summary,A;B,,Code definition,,,,Author-confirmed procedural account,,v1.1
+4,Review and discuss coding and interpretations,author_confirmed_procedural_summary,A;B,,Review and discussion,,,,Author-confirmed procedural account,,v1.1
+5,Organize four themes,author_confirmed_procedural_summary,A;B,,Theme organization,,,,Author-confirmed procedural account,,v1.1
+6,"Retain supportive, mixed and contrary experiences and check original contexts",author_confirmed_procedural_summary,A;B,,Contextual review,,,,Author-confirmed procedural account,,v1.1

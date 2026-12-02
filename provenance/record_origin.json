@@ -1,0 +1,52 @@
+{
+  "record_origin": "script_authored",
+  "empirical_raw_data": false,
+  "description_en": "The previously inspected local answer and rating worksheets were authored by rule-based scripts. They are not authenticated participant observations or independent expert assessments. Their row-level exports are not distributed in this release.",
+  "student_snapshot_sha256": "5c0fd6c0728a78f23e90326062f93a61c57ea69a1d0cffc9e0ca4f8f1b8e48af",
+  "student_snapshot_matches_current_workbooks": true,
+  "generation_source_evidence": [
+    {
+      "sha256": "18d94e3dcaf8a3085eedc3eb88f4725364960b94e95a3f22c430be78433cf1d1",
+      "role": "Local authoring of answer or rating workbooks; not an administration log",
+      "source_identifier": "local_authoring_script_1"
+    },
+    {
+      "sha256": "a55e6bf5450aeb31536c9205b5750814c08d78e655367cc6d8b0d7ab94818e41",
+      "role": "Local authoring of answer or rating workbooks; not an administration log",
+      "source_identifier": "local_authoring_script_2"
+    },
+    {
+      "sha256": "7092c73b1618e6c397925ab0d714f84f7b38386811b4f65ef842e95da4cd2f65",
+      "role": "Local authoring of answer or rating workbooks; not an administration log",
+      "source_identifier": "local_authoring_script_3"
+    },
+    {
+      "sha256": "90a2b89f552c00dba0c7f0772a48da65e6be7f3bdd8572ca288cceb2b334d9ee",
+      "role": "Local authoring of answer or rating workbooks; not an administration log",
+      "source_identifier": "local_authoring_script_4"
+    },
+    {
+      "sha256": "0fe8958b62fc4b87666685a25413f42b0ffddcb14934e95c5afba58344846c18",
+      "role": "Local authoring of answer or rating workbooks; not an administration log",
+      "source_identifier": "local_authoring_script_5"
+    }
+  ],
+  "excluded_fields": [
+    "names",
+    "contact_details",
+    "demographics",
+    "exact_administration_times",
+    "free_text_reflections",
+    "identity_mapping"
+  ],
+  "counts": {
+    "student_summary.csv": 30,
+    "knowledge_responses.csv": 720,
+    "sus_responses.csv": 300,
+    "expert_artifact_ratings.csv": 90,
+    "expert_technical_ratings.csv": 40,
+    "technical_output_index.csv": 12
+  },
+  "row_level_exports_included": false,
+  "authenticated_empirical_raw_records_included": false
+}

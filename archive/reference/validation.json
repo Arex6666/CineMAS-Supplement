@@ -1,0 +1,21 @@
+{
+  "version": "reference",
+  "raw_records_included": false,
+  "source_only_ppo_files": 14,
+  "ppo_selected_tests_passed": 48,
+  "ppo_training_test_deselected": 1,
+  "ppo_source_bytes_preserved": true,
+  "statistics": {
+    "student_outcomes_reproduced": 8,
+    "bca_resamples_per_outcome": 50000,
+    "ancova_hc3_manual_check": "passed",
+    "student_pairwise_kappa_checks": 12,
+    "raw_records_written": 0,
+    "exact_U_reference_tests": "passed",
+    "aggregate_tolerance": 1e-12
+  },
+  "independent_training_validation": false,
+  "raw_data_reproducibility_requires_authorized_inputs": true,
+  "figure_preview_visual_review": "passed",
+  "document_visual_review": "passed"
+}

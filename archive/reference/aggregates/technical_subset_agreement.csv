@@ -1,0 +1,5 @@
+dimension,statistic,estimate,n_outputs,n_source_stories
+Theme consistency,ordinal_alpha,0.7751381972111554,12,3
+Character development,ordinal_alpha,0.5633716617210682,12,3
+Plot coherence,ordinal_alpha,0.48331168831168836,12,3
+Creativity,ordinal_alpha,0.7536155180961824,12,3

@@ -1,0 +1,20 @@
+{
+  "backend": "Python",
+  "matplotlib": "3.10.9",
+  "size_mm": [
+    88.9,
+    45
+  ],
+  "source_rows": 1,
+  "raw_records": 0,
+  "estimate": 14.91525505759366,
+  "ci": [
+    11.688451343799096,
+    18.14205877138822
+  ],
+  "n_per_group": 15,
+  "font": "ancova_source.csv",
+  "text_bounds": "passed",
+  "missing_glyph_warnings": 0,
+  "svg_text_editable": true
+}

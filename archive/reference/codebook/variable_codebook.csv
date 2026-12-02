@@ -1,0 +1,16 @@
+variable,range_or_type,definition
+group,A1 or B1,A1=CineMAS; B1=control; authorized allocation record determines membership
+knowledge_item_pre/post_01..08,0 or 2,Eight multiple-choice item scores; correct response gets 2
+knowledge_item_pre/post_09..12,0..6 integer,"Four short-answer item scores, three 0..2 components each"
+pre,0..100,Sum of pre-test item scores divided by 40 times 100
+post,0..100,Sum of post-test item scores divided by 40 times 100
+gain,-100..100,Post minus pre for the same student
+sus_item_01..10,1..5 integer,Original responses; retain polarity without overwriting original answers
+sus,0..100,2.5 times sum of odd-item(response-1) and even-item(5-response)
+narrative/character/visual/creativity,1..5,Per-student mean of three independent initial artifact ratings
+expert_initial_score,1..5 integer,Record key: expert x output x dimension x rating round
+expert_consensus_score,1..5 integer or missing,Separate discussion outcome; never substitutes for initial ratings
+story_id,nominal,Source-story cluster for technical outputs; no actual identifiers included here
+assigned,boolean,Whether the expert-output pair was assigned; unassigned is not a zero score
+missing_reason,categorical/text,"Preserve unassigned, incomplete and missing records distinctly"
+reflection_segment,text,Meaning-bearing segment; not an additional independent participant

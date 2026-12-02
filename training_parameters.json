@@ -1,0 +1,47 @@
+{
+  "release": "code-2",
+  "core_release": "core-1",
+  "parameter_scope": "Numerical core defaults and caller-managed run settings",
+  "model": {
+    "input_dim": 25,
+    "action_dim": 7,
+    "hidden_sizes": [
+      48,
+      32
+    ]
+  },
+  "ppo": {
+    "gamma": 0.97,
+    "gae_lambda": 0.95,
+    "clip_ratio": 0.2,
+    "value_clip": 0.2,
+    "entropy_coef": 0.01,
+    "value_coef": 0.5,
+    "learning_rate": 0.0007,
+    "gradient_clip_norm": 0.5,
+    "update_epochs": 6,
+    "minibatch_size": 64,
+    "adam_beta1": 0.9,
+    "adam_beta2": 0.999,
+    "adam_epsilon": 1e-08
+  },
+  "run_defaults": {
+    "rollout_steps": 256,
+    "training_episodes": 1200,
+    "evaluation_episodes": 200,
+    "seeds": [
+      11,
+      29,
+      47,
+      71,
+      101
+    ]
+  },
+  "reward_weights": {
+    "technical_quality": 0.6,
+    "human_preference": 0.4,
+    "script_format": 0.2,
+    "script_style": 0.3,
+    "script_content": 0.5
+  }
+}
